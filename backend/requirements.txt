@@ -1,0 +1,9 @@
+Flask
+Flask-CORS
+Flask-Bcrypt
+python-dotenv
+pymongo
+pydub
+SpeechRecognition
+PyAudio
+PyJWT
